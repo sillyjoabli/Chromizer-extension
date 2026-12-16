@@ -1,6 +1,6 @@
 <div align="center">
 
-# Chromizer
+# 💻 Chromizer
 
 **Un fork de ChromeX con una interfaz más agradable**
 
