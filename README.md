@@ -13,7 +13,7 @@ La extensión cuenta con ocho ajustes que se pueden activar a la conveniencia de
 | Ajuste | Función |
 |------|------|
 | Guardador de RAM | Pone a hibernar las pestañas inactivas por más de 10 minutos |
-| x | Reduce paint/GPU: blur, sombras y efectos según el perfil. |
+| Motor de rendimiento CSS | Reduce paint/GPU: blur, sombras y efectos según el perfil. |
 | x | Bloqueo local de rastreadores conocidos. |
 | x | Directory |
 | x | Quita transiciones y animaciones CSS. |
