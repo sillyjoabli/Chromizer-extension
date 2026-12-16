@@ -8,8 +8,8 @@ Optimización por eventos con CSS Performance Engine, Site Optimizer, Mobile Sit
 </div>
 
 ## ⚙ Ajustes
-La extensión cuenta con siete Ajustes que se pueden activar a la conveniencia del usuario
-| Path | Type | Purpose |
+La extensión cuenta con siete ajustes que se pueden activar a la conveniencia del usuario
+| Path  | Purpose |
 |------|------|---------|
 | github | Directory | GitHub Actions workflows and repository automation |
 | docs | Directory | Documentation — **[DATA_CONTRACT.md](docs/DATA_CONTRACT.md)**, **[SCALING.md](docs/SCALING.md)** |
