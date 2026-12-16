@@ -12,7 +12,7 @@ Optimización por eventos con CSS Performance Engine, Site Optimizer, Mobile Sit
 La extensión cuenta con ocho ajustes que se pueden activar a la conveniencia del usuario
 | Ajuste | Función |
 |------|------|
-| Guardador de RAM | Pone a hibernar las pestañas inactivas por más de 10 minutos |
+| Guardador de RAM | Hibernación tras 10 minutos de inactividad en una pestaña |
 | Motor de rendimiento CSS | Reduce paint/GPU: blur, sombras y efectos según el perfil. |
 | Ahorro de red | Bloqueo local de rastreadores conocidos. |
 | Reducir movimientos | Quita transiciones y animaciones CSS. |
