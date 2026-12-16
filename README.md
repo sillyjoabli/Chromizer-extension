@@ -9,7 +9,7 @@ Optimización por eventos con CSS Performance Engine, Site Optimizer, Mobile Sit
 
 ## ⚙ Ajustes
 La extensión cuenta con siete ajustes que se pueden activar a la conveniencia del usuario
-| Path | Type |
+| Ajuste | Función |
 |------|------|
 | `.github` | Directory |
 | `docs` | Directory |
