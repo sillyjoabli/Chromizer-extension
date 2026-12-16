@@ -22,3 +22,9 @@ La extensión cuenta con ocho ajustes que se pueden activar a la conveniencia de
 | Forzar interfaz móvil | Mobile Site Mode: pide la versión móvil por User-Agent y JavaScript. Incluido en PRO y EXTREME. |
 
 ## 🔥  Modos
+También cuenta con tres modos distintos que se pueden usar dependiendo que tan modesto es el hardware
+| Modo | Características |
+|------|------|
+| Lite | CSS ligero, RAM, red y movimiento; sin JavaScript de contenido. |
+| Pro | CSS equilibrado, Site Optimizer y Mobile Site Mode. |
+| Extremo | CSS máximo y recortes agresivos: puede alterar funciones y diseño. |
