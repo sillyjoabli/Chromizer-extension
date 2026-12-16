@@ -5,13 +5,14 @@
 **Un fork de ChromeX con una interfaz más agradable**
 
 Optimización por eventos con CSS Performance Engine, Site Optimizer, Mobile Site Mode y carga reducida para hardware modesto.
+
 </div>
 
 ## ⚙ Ajustes
-La extensión cuenta con siete ajustes que se pueden activar a la conveniencia del usuario
+La extensión cuenta con ocho ajustes que se pueden activar a la conveniencia del usuario
 | Ajuste | Función |
 |------|------|
-| `.github` | Directory |
+| Guardador de RAM | Pone a hibernar las pestañas inactivas por más de 10 minutos |
 | `docs` | Directory |
 | `scripts` | Directory |
 | `workers` | Directory |
