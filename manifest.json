@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
     "name": "Chromizer",
-  "version": "1.5.4",
+  "version": "1.6.4",
   "minimum_chrome_version": "120",
   "description": "Optimización por eventos con CSS Performance Engine, Site Optimizer, Mobile Site Mode y carga reducida para hardware modesto.",
   "permissions": [
