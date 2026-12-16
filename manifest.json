@@ -9,7 +9,7 @@
     "tabs",
     "alarms",
     "scripting",
-    "declarativeNetRequest", 
+    "declarativeNetRequest" 
   ],
   "host_permissions": [
     "http://*/*",
