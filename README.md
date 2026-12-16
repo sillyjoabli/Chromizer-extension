@@ -23,8 +23,11 @@ La extensión cuenta con ocho ajustes que se pueden activar a la conveniencia de
 
 ## 🔥  Modos
 También cuenta con tres modos distintos que se pueden usar dependiendo que tan modesto es el hardware
-| Modo | Características |
-|------|------|
-| Lite | CSS ligero, RAM, red y movimiento; sin JavaScript de contenido. |
-| Pro | CSS equilibrado, Site Optimizer y Mobile Site Mode. |
-| Extremo | CSS máximo y recortes agresivos: puede alterar funciones y diseño. |
+| Modo | Características | Recomendado para |
+|------|------|------|
+| Lite | CSS ligero, RAM, red y movimiento; sin JavaScript de contenido. | Hardware de Mejor rendimiento |
+| Pro | CSS equilibrado, Site Optimizer y Mobile Site Mode. | Hardware con bajo rendimiento |
+| Extremo | CSS máximo y recortes agresivos: puede alterar funciones y diseño. | Hardware demasiado modesto |
+
+> Recarga las páginas abiertas para aplicar todos los cambios.
+
