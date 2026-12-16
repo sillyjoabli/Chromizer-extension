@@ -11,3 +11,6 @@ a:hover{text-decoration:underline}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 :focus-visible{outline:2px solid #8ceac5;outline-offset:3px}
 @media (max-width:560px){form{flex-direction:column}button{width:100%}nav{gap:18px 24px}}
+h1 {
+  text-align: center;
+}
